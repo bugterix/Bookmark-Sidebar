@@ -1,0 +1,108 @@
+{
+  "settings": {
+    "message": "Inställningar"
+  },
+  "mode": {
+    "message": "Utseende"
+  },
+  "icon": {
+    "message": "Ikoner"
+  },
+  "context": {
+    "message": "Snabbmeny"
+  },
+  "language": {
+    "message": "Språk"
+  },
+  "auto": {
+    "message": "Automatiskt"
+  },
+  "light": {
+    "message": "Ljust"
+  },
+  "dark": {
+    "message": "Mörkt"
+  },
+  "empty": {
+    "message": "Inga bokmärken hittades"
+  },
+  "loadError": {
+    "message": "Det gick inte att läsa in bokmärken."
+  },
+  "bookmarks": {
+    "message": "Bokmärken"
+  },
+  "editBookmark": {
+    "message": "Redigera bokmärke"
+  },
+  "renameFolder": {
+    "message": "Byt namn på mapp"
+  },
+  "name": {
+    "message": "Namn"
+  },
+  "cancel": {
+    "message": "Avbryt"
+  },
+  "save": {
+    "message": "Spara"
+  },
+  "openAllTabs": {
+    "message": "Öppna alla i nya flikar"
+  },
+  "openAllWindow": {
+    "message": "Öppna alla i ett nytt fönster"
+  },
+  "open": {
+    "message": "Öppna"
+  },
+  "openTab": {
+    "message": "Öppna i ny flik"
+  },
+  "openWindow": {
+    "message": "Öppna i nytt fönster"
+  },
+  "edit": {
+    "message": "Redigera"
+  },
+  "rename": {
+    "message": "Byt namn"
+  },
+  "copyLink": {
+    "message": "Kopiera länk"
+  },
+  "delete": {
+    "message": "Ta bort"
+  },
+  "confirmFolder": {
+    "message": "Ta bort mappen ”$NAME$” och alla dess bokmärken?",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "confirmBookmark": {
+    "message": "Ta bort bokmärket ”$NAME$”?",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "actionError": {
+    "message": "Åtgärden misslyckades: "
+  },
+  "saveError": {
+    "message": "Det gick inte att spara: "
+  },
+  "iconAuto": {
+    "message": "Ikon: Automatisk"
+  },
+  "iconLight": {
+    "message": "Ikon: Ljus"
+  },
+  "iconDark": {
+    "message": "Ikon: Mörk"
+  }
+}
