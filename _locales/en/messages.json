@@ -1,0 +1,108 @@
+{
+  "settings": {
+    "message": "Settings"
+  },
+  "mode": {
+    "message": "Appearance"
+  },
+  "icon": {
+    "message": "Icons"
+  },
+  "context": {
+    "message": "Context menu"
+  },
+  "language": {
+    "message": "Language"
+  },
+  "auto": {
+    "message": "Automatic"
+  },
+  "light": {
+    "message": "Light"
+  },
+  "dark": {
+    "message": "Dark"
+  },
+  "empty": {
+    "message": "No bookmarks found"
+  },
+  "loadError": {
+    "message": "Could not load bookmarks."
+  },
+  "bookmarks": {
+    "message": "Bookmarks"
+  },
+  "editBookmark": {
+    "message": "Edit bookmark"
+  },
+  "renameFolder": {
+    "message": "Rename folder"
+  },
+  "name": {
+    "message": "Name"
+  },
+  "cancel": {
+    "message": "Cancel"
+  },
+  "save": {
+    "message": "Save"
+  },
+  "openAllTabs": {
+    "message": "Open all in new tabs"
+  },
+  "openAllWindow": {
+    "message": "Open all in new window"
+  },
+  "open": {
+    "message": "Open"
+  },
+  "openTab": {
+    "message": "Open in new tab"
+  },
+  "openWindow": {
+    "message": "Open in new window"
+  },
+  "edit": {
+    "message": "Edit"
+  },
+  "rename": {
+    "message": "Rename"
+  },
+  "copyLink": {
+    "message": "Copy link"
+  },
+  "delete": {
+    "message": "Delete"
+  },
+  "confirmFolder": {
+    "message": "Delete folder “$NAME$” and all its bookmarks?",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "confirmBookmark": {
+    "message": "Delete bookmark “$NAME$”?",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "actionError": {
+    "message": "Action failed: "
+  },
+  "saveError": {
+    "message": "Could not save: "
+  },
+  "iconAuto": {
+    "message": "Icon: Automatic"
+  },
+  "iconLight": {
+    "message": "Icon: Light"
+  },
+  "iconDark": {
+    "message": "Icon: Dark"
+  }
+}
