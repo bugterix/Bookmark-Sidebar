@@ -1,0 +1,108 @@
+{
+  "settings": {
+    "message": "Configuración"
+  },
+  "mode": {
+    "message": "Apariencia"
+  },
+  "icon": {
+    "message": "Iconos"
+  },
+  "context": {
+    "message": "Menú contextual"
+  },
+  "language": {
+    "message": "Idioma"
+  },
+  "auto": {
+    "message": "Automático"
+  },
+  "light": {
+    "message": "Claro"
+  },
+  "dark": {
+    "message": "Oscuro"
+  },
+  "empty": {
+    "message": "No hay marcadores"
+  },
+  "loadError": {
+    "message": "No se pudieron cargar los marcadores."
+  },
+  "bookmarks": {
+    "message": "Marcadores"
+  },
+  "editBookmark": {
+    "message": "Editar marcador"
+  },
+  "renameFolder": {
+    "message": "Cambiar nombre de carpeta"
+  },
+  "name": {
+    "message": "Nombre"
+  },
+  "cancel": {
+    "message": "Cancelar"
+  },
+  "save": {
+    "message": "Guardar"
+  },
+  "openAllTabs": {
+    "message": "Abrir todos en pestañas nuevas"
+  },
+  "openAllWindow": {
+    "message": "Abrir todos en una ventana nueva"
+  },
+  "open": {
+    "message": "Abrir"
+  },
+  "openTab": {
+    "message": "Abrir en una pestaña nueva"
+  },
+  "openWindow": {
+    "message": "Abrir en una ventana nueva"
+  },
+  "edit": {
+    "message": "Editar"
+  },
+  "rename": {
+    "message": "Cambiar nombre"
+  },
+  "copyLink": {
+    "message": "Copiar enlace"
+  },
+  "delete": {
+    "message": "Eliminar"
+  },
+  "confirmFolder": {
+    "message": "¿Eliminar la carpeta «$NAME$» y todos sus marcadores?",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "confirmBookmark": {
+    "message": "¿Eliminar el marcador «$NAME$»?",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "actionError": {
+    "message": "Error en la acción: "
+  },
+  "saveError": {
+    "message": "Error al guardar: "
+  },
+  "iconAuto": {
+    "message": "Icono: Automático"
+  },
+  "iconLight": {
+    "message": "Icono: Claro"
+  },
+  "iconDark": {
+    "message": "Icono: Oscuro"
+  }
+}
