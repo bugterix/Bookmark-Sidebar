@@ -1,0 +1,151 @@
+/* System-aware, dependency-free Chrome-like bookmark sidebar. */
+:root {
+  color-scheme: light;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 17px;
+  font-weight: 400;
+  --bg: #fff;
+  --fg: #25262b;
+  --muted: #62666d;
+  --surface: #fff;
+  --line: #dadce0;
+  --folder-color: #62666d;
+  --hover-blue: #007aff;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --bg: #24252a;
+    --fg: #e3e3e3;
+    --muted: #b3b6bc;
+    --surface: #2d2f34;
+    --line: #45474d;
+    --folder-color: #e3e3e3;
+  }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); }
+main { padding: 8px 0; }
+.item {
+  display: flex; align-items: center; gap: 8px;
+  height: 28px; min-height: 28px;
+  padding: 0 10px 0 calc(8px + var(--depth)*16px);
+  cursor: pointer; white-space: nowrap; user-select: none;
+  border-radius: 4px; margin: 0 4px;
+}
+.item:hover { background: var(--hover-blue); color: #fff; }
+.item:focus-visible { outline: 2px solid var(--hover-blue); outline-offset: -2px; }
+.chevron {
+  width: 17px; flex: none; color: var(--muted);
+  font-size: 17px; line-height: 1; text-align: center;
+}
+.folder-icon { width: 18px; height: 18px; flex: none; color: var(--folder-color); }
+.item:hover .chevron, .item:hover .folder-icon { color: #fff; }
+.icon { width: 16px; height: 16px; flex: none; object-fit: contain; }
+.name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.children[hidden] { display: none; }
+.empty { color: var(--muted); padding: 12px 16px; }
+
+dialog {
+  border: 1px solid var(--line); border-radius: 12px;
+  background: var(--surface); color: var(--fg);
+  width: min(360px, calc(100vw - 24px));
+  padding: 20px; box-shadow: 0 10px 32px #0004;
+}
+dialog::backdrop { background: #0006; }
+dialog h2 { font-size: 17px; font-weight: 500; margin: 0 0 15px; }
+dialog label { display: block; font-size: 13px; margin: 12px 0; }
+dialog input {
+  display: block; width: 100%; font: inherit; font-size: 14px;
+  margin-top: 5px; padding: 8px; border: 1px solid var(--muted);
+  border-radius: 5px; background: var(--bg); color: var(--fg);
+}
+.dialog-actions { display: flex; justify-content: flex-end; gap: 8px; margin-top: 20px; }
+.dialog-actions button {
+  padding: 8px 12px; border: 1px solid var(--muted); border-radius: 6px;
+  background: var(--bg); color: var(--fg); cursor: pointer;
+}
+.dialog-actions button[type=submit] {
+  background: var(--fg); color: var(--bg); border-color: var(--fg);
+}
+
+/* Platform-specific Chrome-like context menu geometry. */
+:root {
+  --menu-font-size: 13px;
+  --menu-row-height: 28px;
+  --menu-padding-y: 5px;
+  --menu-padding-x: 16px;
+  --menu-radius: 8px;
+  --menu-separator-margin: 5px;
+  --menu-min-width: 210px;
+  --menu-shadow: 0 4px 16px #0003;
+}
+/* macOS: compact rounded pop-up menus. */
+:root[data-platform="mac"] {
+  --menu-font-size: 13px;
+  --menu-row-height: 28px;
+  --menu-padding-y: 5px;
+  --menu-padding-x: 16px;
+  --menu-radius: 8px;
+}
+/* Windows: slightly taller menu items and more squared corners. */
+:root[data-platform="win"] {
+  --menu-font-size: 14px;
+  --menu-row-height: 32px;
+  --menu-padding-y: 4px;
+  --menu-padding-x: 14px;
+  --menu-radius: 6px;
+  --menu-separator-margin: 4px;
+  --menu-shadow: 0 6px 20px #0003;
+}
+/* Linux: compact GTK-like menu geometry; actual distro styles vary. */
+:root[data-platform="linux"] {
+  --menu-font-size: 13px;
+  --menu-row-height: 30px;
+  --menu-padding-y: 4px;
+  --menu-padding-x: 14px;
+  --menu-radius: 5px;
+}
+/* ChromeOS: slightly larger touch-friendly menu rows. */
+:root[data-platform="cros"] {
+  --menu-font-size: 14px;
+  --menu-row-height: 32px;
+  --menu-padding-y: 6px;
+  --menu-padding-x: 16px;
+  --menu-radius: 8px;
+}
+.context-menu {
+  min-width: var(--menu-min-width);
+  padding: var(--menu-padding-y) 0;
+  border-radius: var(--menu-radius);
+  box-shadow: var(--menu-shadow);
+  font-size: var(--menu-font-size);
+}
+.menu-entry {
+  height: var(--menu-row-height);
+  min-height: var(--menu-row-height);
+  padding: 0 var(--menu-padding-x);
+}
+.menu-separator { margin: var(--menu-separator-margin) 0; }
+
+.context-menu {
+  position: fixed; z-index: 1000;
+  max-width: min(340px, calc(100vw - 12px));
+  background: var(--surface); color: var(--fg);
+  border: 1px solid var(--line);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  font-weight: 400; line-height: normal;
+}
+.context-menu[hidden] { display: none; }
+.menu-entry {
+  display: flex; align-items: center; width: 100%;
+  text-align: left; border: 0; border-radius: 0;
+  background: transparent; color: inherit;
+  font: inherit; line-height: 1.25;
+  cursor: pointer; white-space: nowrap;
+}
+.menu-entry:hover, .menu-entry:focus-visible {
+  background: var(--hover-blue); color: #fff; outline: none;
+}
+.menu-entry:disabled { opacity: .45; cursor: default; }
+.menu-separator { height: 1px; background: var(--line); }
