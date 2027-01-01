@@ -1,0 +1,108 @@
+{
+  "settings": {
+    "message": "Nastavení"
+  },
+  "mode": {
+    "message": "Vzhled"
+  },
+  "icon": {
+    "message": "Ikony"
+  },
+  "context": {
+    "message": "Kontextová nabídka"
+  },
+  "language": {
+    "message": "Jazyk"
+  },
+  "auto": {
+    "message": "Automaticky"
+  },
+  "light": {
+    "message": "Světlý"
+  },
+  "dark": {
+    "message": "Tmavý"
+  },
+  "empty": {
+    "message": "Nebyly nalezeny žádné záložky"
+  },
+  "loadError": {
+    "message": "Záložky se nepodařilo načíst."
+  },
+  "bookmarks": {
+    "message": "Záložky"
+  },
+  "editBookmark": {
+    "message": "Upravit záložku"
+  },
+  "renameFolder": {
+    "message": "Přejmenovat složku"
+  },
+  "name": {
+    "message": "Název"
+  },
+  "cancel": {
+    "message": "Zrušit"
+  },
+  "save": {
+    "message": "Uložit"
+  },
+  "openAllTabs": {
+    "message": "Otevřít vše na nových kartách"
+  },
+  "openAllWindow": {
+    "message": "Otevřít vše v novém okně"
+  },
+  "open": {
+    "message": "Otevřít"
+  },
+  "openTab": {
+    "message": "Otevřít na nové kartě"
+  },
+  "openWindow": {
+    "message": "Otevřít v novém okně"
+  },
+  "edit": {
+    "message": "Upravit"
+  },
+  "rename": {
+    "message": "Přejmenovat"
+  },
+  "copyLink": {
+    "message": "Kopírovat odkaz"
+  },
+  "delete": {
+    "message": "Smazat"
+  },
+  "confirmFolder": {
+    "message": "Smazat složku „$NAME$“ a všechny její záložky?",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "confirmBookmark": {
+    "message": "Smazat záložku „$NAME$“?",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "actionError": {
+    "message": "Akce se nezdařila: "
+  },
+  "saveError": {
+    "message": "Nepodařilo se uložit: "
+  },
+  "iconAuto": {
+    "message": "Ikona: Automaticky"
+  },
+  "iconLight": {
+    "message": "Ikona: Světlá"
+  },
+  "iconDark": {
+    "message": "Ikona: Tmavá"
+  }
+}
