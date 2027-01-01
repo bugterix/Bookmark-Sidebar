@@ -1,0 +1,108 @@
+{
+  "settings": {
+    "message": "Настройки"
+  },
+  "mode": {
+    "message": "Оформление"
+  },
+  "icon": {
+    "message": "Значки"
+  },
+  "context": {
+    "message": "Контекстное меню"
+  },
+  "language": {
+    "message": "Язык"
+  },
+  "auto": {
+    "message": "Автоматически"
+  },
+  "light": {
+    "message": "Светлая"
+  },
+  "dark": {
+    "message": "Тёмная"
+  },
+  "empty": {
+    "message": "Закладки не найдены"
+  },
+  "loadError": {
+    "message": "Не удалось загрузить закладки."
+  },
+  "bookmarks": {
+    "message": "Закладки"
+  },
+  "editBookmark": {
+    "message": "Изменить закладку"
+  },
+  "renameFolder": {
+    "message": "Переименовать папку"
+  },
+  "name": {
+    "message": "Название"
+  },
+  "cancel": {
+    "message": "Отмена"
+  },
+  "save": {
+    "message": "Сохранить"
+  },
+  "openAllTabs": {
+    "message": "Открыть все в новых вкладках"
+  },
+  "openAllWindow": {
+    "message": "Открыть все в новом окне"
+  },
+  "open": {
+    "message": "Открыть"
+  },
+  "openTab": {
+    "message": "Открыть в новой вкладке"
+  },
+  "openWindow": {
+    "message": "Открыть в новом окне"
+  },
+  "edit": {
+    "message": "Изменить"
+  },
+  "rename": {
+    "message": "Переименовать"
+  },
+  "copyLink": {
+    "message": "Копировать ссылку"
+  },
+  "delete": {
+    "message": "Удалить"
+  },
+  "confirmFolder": {
+    "message": "Удалить папку «$NAME$» и все её закладки?",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "confirmBookmark": {
+    "message": "Удалить закладку «$NAME$»?",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "actionError": {
+    "message": "Ошибка действия: "
+  },
+  "saveError": {
+    "message": "Ошибка сохранения: "
+  },
+  "iconAuto": {
+    "message": "Значок: Автоматически"
+  },
+  "iconLight": {
+    "message": "Значок: Светлый"
+  },
+  "iconDark": {
+    "message": "Значок: Тёмный"
+  }
+}
