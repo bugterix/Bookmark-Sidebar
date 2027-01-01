@@ -1,0 +1,108 @@
+{
+  "settings": {
+    "message": "Definições"
+  },
+  "mode": {
+    "message": "Aspeto"
+  },
+  "icon": {
+    "message": "Ícones"
+  },
+  "context": {
+    "message": "Menu de contexto"
+  },
+  "language": {
+    "message": "Idioma"
+  },
+  "auto": {
+    "message": "Automático"
+  },
+  "light": {
+    "message": "Claro"
+  },
+  "dark": {
+    "message": "Escuro"
+  },
+  "empty": {
+    "message": "Nenhum marcador encontrado"
+  },
+  "loadError": {
+    "message": "Não foi possível carregar os marcadores."
+  },
+  "bookmarks": {
+    "message": "Marcadores"
+  },
+  "editBookmark": {
+    "message": "Editar marcador"
+  },
+  "renameFolder": {
+    "message": "Mudar o nome da pasta"
+  },
+  "name": {
+    "message": "Nome"
+  },
+  "cancel": {
+    "message": "Cancelar"
+  },
+  "save": {
+    "message": "Guardar"
+  },
+  "openAllTabs": {
+    "message": "Abrir todos em novos separadores"
+  },
+  "openAllWindow": {
+    "message": "Abrir todos numa nova janela"
+  },
+  "open": {
+    "message": "Abrir"
+  },
+  "openTab": {
+    "message": "Abrir num novo separador"
+  },
+  "openWindow": {
+    "message": "Abrir numa nova janela"
+  },
+  "edit": {
+    "message": "Editar"
+  },
+  "rename": {
+    "message": "Mudar o nome"
+  },
+  "copyLink": {
+    "message": "Copiar ligação"
+  },
+  "delete": {
+    "message": "Eliminar"
+  },
+  "confirmFolder": {
+    "message": "Eliminar a pasta “$NAME$” e todos os seus marcadores?",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "confirmBookmark": {
+    "message": "Eliminar o marcador “$NAME$”?",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "actionError": {
+    "message": "Falha na operação: "
+  },
+  "saveError": {
+    "message": "Não foi possível guardar: "
+  },
+  "iconAuto": {
+    "message": "Ícone: Automático"
+  },
+  "iconLight": {
+    "message": "Ícone: Claro"
+  },
+  "iconDark": {
+    "message": "Ícone: Escuro"
+  }
+}
