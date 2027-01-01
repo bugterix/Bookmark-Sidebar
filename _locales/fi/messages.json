@@ -1,0 +1,108 @@
+{
+  "settings": {
+    "message": "Asetukset"
+  },
+  "mode": {
+    "message": "Ulkoasu"
+  },
+  "icon": {
+    "message": "Kuvakkeet"
+  },
+  "context": {
+    "message": "Pikavalikko"
+  },
+  "language": {
+    "message": "Kieli"
+  },
+  "auto": {
+    "message": "Automaattinen"
+  },
+  "light": {
+    "message": "Vaalea"
+  },
+  "dark": {
+    "message": "Tumma"
+  },
+  "empty": {
+    "message": "Kirjanmerkkejä ei löytynyt"
+  },
+  "loadError": {
+    "message": "Kirjanmerkkejä ei voitu ladata."
+  },
+  "bookmarks": {
+    "message": "Kirjanmerkit"
+  },
+  "editBookmark": {
+    "message": "Muokkaa kirjanmerkkiä"
+  },
+  "renameFolder": {
+    "message": "Nimeä kansio uudelleen"
+  },
+  "name": {
+    "message": "Nimi"
+  },
+  "cancel": {
+    "message": "Peruuta"
+  },
+  "save": {
+    "message": "Tallenna"
+  },
+  "openAllTabs": {
+    "message": "Avaa kaikki uusiin välilehtiin"
+  },
+  "openAllWindow": {
+    "message": "Avaa kaikki uuteen ikkunaan"
+  },
+  "open": {
+    "message": "Avaa"
+  },
+  "openTab": {
+    "message": "Avaa uuteen välilehteen"
+  },
+  "openWindow": {
+    "message": "Avaa uuteen ikkunaan"
+  },
+  "edit": {
+    "message": "Muokkaa"
+  },
+  "rename": {
+    "message": "Nimeä uudelleen"
+  },
+  "copyLink": {
+    "message": "Kopioi linkki"
+  },
+  "delete": {
+    "message": "Poista"
+  },
+  "confirmFolder": {
+    "message": "Poistetaanko kansio ”$NAME$” ja kaikki sen kirjanmerkit?",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "confirmBookmark": {
+    "message": "Poistetaanko kirjanmerkki ”$NAME$”?",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "actionError": {
+    "message": "Toiminto epäonnistui: "
+  },
+  "saveError": {
+    "message": "Tallennus epäonnistui: "
+  },
+  "iconAuto": {
+    "message": "Kuvake: Automaattinen"
+  },
+  "iconLight": {
+    "message": "Kuvake: Vaalea"
+  },
+  "iconDark": {
+    "message": "Kuvake: Tumma"
+  }
+}
