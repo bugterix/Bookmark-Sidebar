@@ -1,0 +1,108 @@
+{
+  "settings": {
+    "message": "设置"
+  },
+  "mode": {
+    "message": "外观"
+  },
+  "icon": {
+    "message": "图标"
+  },
+  "context": {
+    "message": "右键菜单"
+  },
+  "language": {
+    "message": "语言"
+  },
+  "auto": {
+    "message": "自动"
+  },
+  "light": {
+    "message": "浅色"
+  },
+  "dark": {
+    "message": "深色"
+  },
+  "empty": {
+    "message": "没有书签"
+  },
+  "loadError": {
+    "message": "无法加载书签。"
+  },
+  "bookmarks": {
+    "message": "书签"
+  },
+  "editBookmark": {
+    "message": "编辑书签"
+  },
+  "renameFolder": {
+    "message": "重命名文件夹"
+  },
+  "name": {
+    "message": "名称"
+  },
+  "cancel": {
+    "message": "取消"
+  },
+  "save": {
+    "message": "保存"
+  },
+  "openAllTabs": {
+    "message": "在新标签页中打开全部"
+  },
+  "openAllWindow": {
+    "message": "在新窗口中打开全部"
+  },
+  "open": {
+    "message": "打开"
+  },
+  "openTab": {
+    "message": "在新标签页中打开"
+  },
+  "openWindow": {
+    "message": "在新窗口中打开"
+  },
+  "edit": {
+    "message": "编辑"
+  },
+  "rename": {
+    "message": "重命名"
+  },
+  "copyLink": {
+    "message": "复制链接"
+  },
+  "delete": {
+    "message": "删除"
+  },
+  "confirmFolder": {
+    "message": "确定删除文件夹“$NAME$”及其所有书签吗？",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "confirmBookmark": {
+    "message": "确定删除书签“$NAME$”吗？",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "actionError": {
+    "message": "操作失败："
+  },
+  "saveError": {
+    "message": "保存失败："
+  },
+  "iconAuto": {
+    "message": "图标：自动"
+  },
+  "iconLight": {
+    "message": "图标：浅色"
+  },
+  "iconDark": {
+    "message": "图标：深色"
+  }
+}
