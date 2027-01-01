@@ -1,0 +1,108 @@
+{
+  "settings": {
+    "message": "Impostazioni"
+  },
+  "mode": {
+    "message": "Aspetto"
+  },
+  "icon": {
+    "message": "Icone"
+  },
+  "context": {
+    "message": "Menu contestuale"
+  },
+  "language": {
+    "message": "Lingua"
+  },
+  "auto": {
+    "message": "Automatico"
+  },
+  "light": {
+    "message": "Chiaro"
+  },
+  "dark": {
+    "message": "Scuro"
+  },
+  "empty": {
+    "message": "Nessun segnalibro trovato"
+  },
+  "loadError": {
+    "message": "Impossibile caricare i segnalibri."
+  },
+  "bookmarks": {
+    "message": "Segnalibri"
+  },
+  "editBookmark": {
+    "message": "Modifica segnalibro"
+  },
+  "renameFolder": {
+    "message": "Rinomina cartella"
+  },
+  "name": {
+    "message": "Nome"
+  },
+  "cancel": {
+    "message": "Annulla"
+  },
+  "save": {
+    "message": "Salva"
+  },
+  "openAllTabs": {
+    "message": "Apri tutti in nuove schede"
+  },
+  "openAllWindow": {
+    "message": "Apri tutti in una nuova finestra"
+  },
+  "open": {
+    "message": "Apri"
+  },
+  "openTab": {
+    "message": "Apri in una nuova scheda"
+  },
+  "openWindow": {
+    "message": "Apri in una nuova finestra"
+  },
+  "edit": {
+    "message": "Modifica"
+  },
+  "rename": {
+    "message": "Rinomina"
+  },
+  "copyLink": {
+    "message": "Copia link"
+  },
+  "delete": {
+    "message": "Elimina"
+  },
+  "confirmFolder": {
+    "message": "Eliminare la cartella “$NAME$” e tutti i suoi segnalibri?",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "confirmBookmark": {
+    "message": "Eliminare il segnalibro “$NAME$”?",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "actionError": {
+    "message": "Operazione non riuscita: "
+  },
+  "saveError": {
+    "message": "Impossibile salvare: "
+  },
+  "iconAuto": {
+    "message": "Icona: Automatica"
+  },
+  "iconLight": {
+    "message": "Icona: Chiara"
+  },
+  "iconDark": {
+    "message": "Icona: Scura"
+  }
+}
