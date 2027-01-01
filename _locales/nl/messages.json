@@ -1,0 +1,108 @@
+{
+  "settings": {
+    "message": "Instellingen"
+  },
+  "mode": {
+    "message": "Weergave"
+  },
+  "icon": {
+    "message": "Pictogrammen"
+  },
+  "context": {
+    "message": "Contextmenu"
+  },
+  "language": {
+    "message": "Taal"
+  },
+  "auto": {
+    "message": "Automatisch"
+  },
+  "light": {
+    "message": "Licht"
+  },
+  "dark": {
+    "message": "Donker"
+  },
+  "empty": {
+    "message": "Geen bladwijzers gevonden"
+  },
+  "loadError": {
+    "message": "Kan bladwijzers niet laden."
+  },
+  "bookmarks": {
+    "message": "Bladwijzers"
+  },
+  "editBookmark": {
+    "message": "Bladwijzer bewerken"
+  },
+  "renameFolder": {
+    "message": "Map hernoemen"
+  },
+  "name": {
+    "message": "Naam"
+  },
+  "cancel": {
+    "message": "Annuleren"
+  },
+  "save": {
+    "message": "Opslaan"
+  },
+  "openAllTabs": {
+    "message": "Alles openen in nieuwe tabbladen"
+  },
+  "openAllWindow": {
+    "message": "Alles openen in een nieuw venster"
+  },
+  "open": {
+    "message": "Openen"
+  },
+  "openTab": {
+    "message": "Openen in nieuw tabblad"
+  },
+  "openWindow": {
+    "message": "Openen in nieuw venster"
+  },
+  "edit": {
+    "message": "Bewerken"
+  },
+  "rename": {
+    "message": "Hernoemen"
+  },
+  "copyLink": {
+    "message": "Link kopiëren"
+  },
+  "delete": {
+    "message": "Verwijderen"
+  },
+  "confirmFolder": {
+    "message": "Map ‘$NAME$’ en alle bladwijzers daarin verwijderen?",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "confirmBookmark": {
+    "message": "Bladwijzer ‘$NAME$’ verwijderen?",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "actionError": {
+    "message": "Actie mislukt: "
+  },
+  "saveError": {
+    "message": "Opslaan mislukt: "
+  },
+  "iconAuto": {
+    "message": "Pictogram: Automatisch"
+  },
+  "iconLight": {
+    "message": "Pictogram: Licht"
+  },
+  "iconDark": {
+    "message": "Pictogram: Donker"
+  }
+}
