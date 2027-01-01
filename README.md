@@ -1,9 +1,6 @@
 # Bookmark-Sidebar
 Repository for my little Chrome Extension.
 
-Link to Chrome Web Store:
-https://chromewebstore.google.com/detail/bookmark-sidebar/fkkffmapcioidibligmpholkmcikbgea?authuser=0&hl=de
-
 # Bookmark Sidebar 1.3.0
 
 Technical cleanup, no visual redesign.
