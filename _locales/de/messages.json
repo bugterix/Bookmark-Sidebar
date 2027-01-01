@@ -1,0 +1,108 @@
+{
+  "settings": {
+    "message": "Einstellungen"
+  },
+  "mode": {
+    "message": "Darstellung"
+  },
+  "icon": {
+    "message": "Symbole"
+  },
+  "context": {
+    "message": "Kontextmenü"
+  },
+  "language": {
+    "message": "Sprache"
+  },
+  "auto": {
+    "message": "Automatisch"
+  },
+  "light": {
+    "message": "Hell"
+  },
+  "dark": {
+    "message": "Dunkel"
+  },
+  "empty": {
+    "message": "Keine Lesezeichen vorhanden"
+  },
+  "loadError": {
+    "message": "Lesezeichen konnten nicht geladen werden."
+  },
+  "bookmarks": {
+    "message": "Lesezeichen"
+  },
+  "editBookmark": {
+    "message": "Lesezeichen bearbeiten"
+  },
+  "renameFolder": {
+    "message": "Ordner umbenennen"
+  },
+  "name": {
+    "message": "Name"
+  },
+  "cancel": {
+    "message": "Abbrechen"
+  },
+  "save": {
+    "message": "Speichern"
+  },
+  "openAllTabs": {
+    "message": "Alle in neuen Tabs öffnen"
+  },
+  "openAllWindow": {
+    "message": "Alle in neuem Fenster öffnen"
+  },
+  "open": {
+    "message": "Öffnen"
+  },
+  "openTab": {
+    "message": "In neuem Tab öffnen"
+  },
+  "openWindow": {
+    "message": "In neuem Fenster öffnen"
+  },
+  "edit": {
+    "message": "Bearbeiten"
+  },
+  "rename": {
+    "message": "Umbenennen"
+  },
+  "copyLink": {
+    "message": "Link kopieren"
+  },
+  "delete": {
+    "message": "Löschen"
+  },
+  "confirmFolder": {
+    "message": "Ordner „$NAME$“ und alle enthaltenen Lesezeichen wirklich löschen?",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "confirmBookmark": {
+    "message": "Lesezeichen „$NAME$“ wirklich löschen?",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "actionError": {
+    "message": "Aktion fehlgeschlagen: "
+  },
+  "saveError": {
+    "message": "Speichern fehlgeschlagen: "
+  },
+  "iconAuto": {
+    "message": "Symbol: Automatisch"
+  },
+  "iconLight": {
+    "message": "Symbol: Hell"
+  },
+  "iconDark": {
+    "message": "Symbol: Dunkel"
+  }
+}
