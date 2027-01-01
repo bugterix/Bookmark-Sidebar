@@ -1,0 +1,108 @@
+{
+  "settings": {
+    "message": "Paramètres"
+  },
+  "mode": {
+    "message": "Apparence"
+  },
+  "icon": {
+    "message": "Icônes"
+  },
+  "context": {
+    "message": "Menu contextuel"
+  },
+  "language": {
+    "message": "Langue"
+  },
+  "auto": {
+    "message": "Automatique"
+  },
+  "light": {
+    "message": "Clair"
+  },
+  "dark": {
+    "message": "Sombre"
+  },
+  "empty": {
+    "message": "Aucun favori trouvé"
+  },
+  "loadError": {
+    "message": "Impossible de charger les favoris."
+  },
+  "bookmarks": {
+    "message": "Favoris"
+  },
+  "editBookmark": {
+    "message": "Modifier le favori"
+  },
+  "renameFolder": {
+    "message": "Renommer le dossier"
+  },
+  "name": {
+    "message": "Nom"
+  },
+  "cancel": {
+    "message": "Annuler"
+  },
+  "save": {
+    "message": "Enregistrer"
+  },
+  "openAllTabs": {
+    "message": "Tout ouvrir dans de nouveaux onglets"
+  },
+  "openAllWindow": {
+    "message": "Tout ouvrir dans une nouvelle fenêtre"
+  },
+  "open": {
+    "message": "Ouvrir"
+  },
+  "openTab": {
+    "message": "Ouvrir dans un nouvel onglet"
+  },
+  "openWindow": {
+    "message": "Ouvrir dans une nouvelle fenêtre"
+  },
+  "edit": {
+    "message": "Modifier"
+  },
+  "rename": {
+    "message": "Renommer"
+  },
+  "copyLink": {
+    "message": "Copier le lien"
+  },
+  "delete": {
+    "message": "Supprimer"
+  },
+  "confirmFolder": {
+    "message": "Supprimer le dossier « $NAME$ » et tous ses favoris ?",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "confirmBookmark": {
+    "message": "Supprimer le favori « $NAME$ » ?",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "actionError": {
+    "message": "Échec de l’opération : "
+  },
+  "saveError": {
+    "message": "Impossible d’enregistrer : "
+  },
+  "iconAuto": {
+    "message": "Icône : Automatique"
+  },
+  "iconLight": {
+    "message": "Icône : Claire"
+  },
+  "iconDark": {
+    "message": "Icône : Sombre"
+  }
+}
