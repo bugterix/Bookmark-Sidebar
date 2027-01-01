@@ -1,0 +1,108 @@
+{
+  "settings": {
+    "message": "Ustawienia"
+  },
+  "mode": {
+    "message": "Wygląd"
+  },
+  "icon": {
+    "message": "Ikony"
+  },
+  "context": {
+    "message": "Menu kontekstowe"
+  },
+  "language": {
+    "message": "Język"
+  },
+  "auto": {
+    "message": "Automatycznie"
+  },
+  "light": {
+    "message": "Jasny"
+  },
+  "dark": {
+    "message": "Ciemny"
+  },
+  "empty": {
+    "message": "Nie znaleziono zakładek"
+  },
+  "loadError": {
+    "message": "Nie udało się wczytać zakładek."
+  },
+  "bookmarks": {
+    "message": "Zakładki"
+  },
+  "editBookmark": {
+    "message": "Edytuj zakładkę"
+  },
+  "renameFolder": {
+    "message": "Zmień nazwę folderu"
+  },
+  "name": {
+    "message": "Nazwa"
+  },
+  "cancel": {
+    "message": "Anuluj"
+  },
+  "save": {
+    "message": "Zapisz"
+  },
+  "openAllTabs": {
+    "message": "Otwórz wszystkie w nowych kartach"
+  },
+  "openAllWindow": {
+    "message": "Otwórz wszystkie w nowym oknie"
+  },
+  "open": {
+    "message": "Otwórz"
+  },
+  "openTab": {
+    "message": "Otwórz w nowej karcie"
+  },
+  "openWindow": {
+    "message": "Otwórz w nowym oknie"
+  },
+  "edit": {
+    "message": "Edytuj"
+  },
+  "rename": {
+    "message": "Zmień nazwę"
+  },
+  "copyLink": {
+    "message": "Kopiuj link"
+  },
+  "delete": {
+    "message": "Usuń"
+  },
+  "confirmFolder": {
+    "message": "Usunąć folder „$NAME$” i wszystkie znajdujące się w nim zakładki?",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "confirmBookmark": {
+    "message": "Usunąć zakładkę „$NAME$”?",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "actionError": {
+    "message": "Operacja nie powiodła się: "
+  },
+  "saveError": {
+    "message": "Nie udało się zapisać: "
+  },
+  "iconAuto": {
+    "message": "Ikona: Automatycznie"
+  },
+  "iconLight": {
+    "message": "Ikona: Jasna"
+  },
+  "iconDark": {
+    "message": "Ikona: Ciemna"
+  }
+}
